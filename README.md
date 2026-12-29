@@ -14,10 +14,10 @@ These are personal projects. Each has tests, CI and a README that says what it c
 | **[Hookline](https://github.com/imran9945/hookline)** | Delivers webhooks: signed, retried, and picked up by another worker when one dies | Python, FastAPI, PostgreSQL | [Screenshots](https://github.com/imran9945/hookline#readme) |
 | **[Seller Ledger](https://github.com/imran9945/seller-ledger)** | Shows online sellers what they really keep, from the order files they already have | TypeScript, React, Express, PostgreSQL | [Demo](https://imran9945.github.io/seller-ledger/) |
 | **[Flakewatch](https://github.com/imran9945/flakewatch)** | Finds flaky tests in CI and tells them apart from broken ones | TypeScript, GitHub Actions | [Sample report](https://imran9945.github.io/flakewatch/) |
-| **[Feevanta engine](https://github.com/imran9945/feevanta-engine)** | Works out marketplace fees and profit to the cent, with a source for every rate | TypeScript, React | [Calculator](https://imran9945.github.io/feevanta-engine/) |
+| **[Preflight](https://github.com/imran9945/preflight)** | A launch checklist that keeps what you say apart from what was tested, with a site scanner | TypeScript, React, Node | [Checklist](https://imran9945.github.io/preflight/) |
 | **[Recut Studio](https://github.com/imran9945/recut-studio)** | Turns a talk into clips and posts, and marks every word an AI wrote | TypeScript, React, Hono | [Demo](https://imran9945.github.io/recut-studio/) |
 
-Also here: [Preflight](https://github.com/imran9945/preflight), a launch checklist with a site scanner ([open it](https://imran9945.github.io/preflight/)), [tests for a sales chatbot](https://github.com/imran9945/sales-chatbot-tests), and [Selenium tests](https://github.com/imran9945/selenium-bookshop-tests) for a practice shop.
+Also here: [tests for a sales chatbot](https://github.com/imran9945/sales-chatbot-tests), and [Selenium tests](https://github.com/imran9945/selenium-bookshop-tests) for a practice shop.
 
 ## What I use
 
